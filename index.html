@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Icon Navigation Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 24px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #ffcc00;
+    }
+
+    section {
+      height: 100vh;
+      padding-top: 60px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    #home { background-color: #f4f4f4; }
+    #about { background-color: #cce5ff; }
+    #services { background-color: #d4edda; }
+    #contact { background-color: #fff3cd; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar with Icons -->
+  <div class="navbar">
+    <a href="#home" title="Home"><i class="fa-solid fa-house"></i></a>
+    <a href="#about" title="About"><i class="fa-solid fa-user"></i></a>
+    <a href="#services" title="Services"><i class="fa-solid fa-gears"></i></a>
+    <a href="#contact" title="Contact"><i class="fa-solid fa-envelope"></i></a>
+  </div>
+
+  <!-- Page Sections -->
+  <section id="home">
+    <h1>Home</h1>
+    <p>Welcome to the homepage!</p>
+  </section>
+
+  <section id="about">
+    <h1>About</h1>
+    <p>Learn more about us here.</p>
+  </section>
+
+  <section id="services">
+    <h1>Services</h1>
+    <p>Explore our offerings.</p>
+  </section>
+
+  <section id="contact">
+    <h1>Contact</h1>
+    <p>Get in touch with us.</p>
+  </section>
+
+</body>
+</html>
